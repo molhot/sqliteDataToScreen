@@ -1,0 +1,10 @@
+version: '3'
+services:
+  execpython:
+    restart: always
+    build: .
+    container_name: 'execpython3'
+    working_dir: '/root/'
+    tty: true
+    volumes:
+      - ./app:/root/app

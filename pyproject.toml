@@ -1,0 +1,7 @@
+[tool.ruff]
+lint.ignore = [
+    "E501"
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["src", "tests"]
