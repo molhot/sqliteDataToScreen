@@ -1,9 +1,15 @@
 services:
   execpython:
     restart: always
+    tty: true
+    stdin_open: true
+    environment:
+      - UID=${UID}
+      - GID=${GID}
+      - DISPLAY=host.docker.internal:0
     build: .
     container_name: 'execpython3'
-    working_dir: '/root/'
-    tty: true
+    working_dir: /home/app/app/src
     volumes:
-      - ./app:/root/app
+      - ./app:/home/app/app
+      - /tmp/.X11-unix:/tmp/.X11-unix
