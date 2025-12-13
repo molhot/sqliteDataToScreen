@@ -6,7 +6,8 @@ UID=$(id -u) GID=$(id -g) docker compose up --build<br>
 <br>
 dockerにGUIはないのでdocker側にxquartsの操作権限を与えること<br>
 <hr>
-## 注意点
+
+## 注意点 
 ラズパイ上のファイルをできる限り軽くするため、データの管理は基本行わない<br>
 特定のS3に置いておいたファイル（money.db）を取り出し<br>
 python側でsqlite3を使用し読み取り描画を基本的に行う<br>
