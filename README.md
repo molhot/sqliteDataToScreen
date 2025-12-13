@@ -1,3 +1,7 @@
-起動順序
-docker build -t tkinter_app .
-docker run -u=$(id -u $USER):$(id -g $USER) -e DISPLAY=$IP:0 -v /tmp/.X11-unix:/tmp/.X11-unix:rw --rm -it tkinter_app
+## 起動順序 
+[コマンド] 
+UID=$(id -u) GID=$(id -g) docker compose up --build 
+※ただしxquartsをインストール設定を行っておくこと 
+参考：[こちら](https://qiita.com/hoto17296/items/bdb2ab24bc32b6b7f360) 
+ 
+dockerにGUIはないのでdocker側にxquartsの操作権限を与えること 
